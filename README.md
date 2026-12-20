@@ -2,7 +2,7 @@
 
 Desenvolvedor em formação em Análise e Desenvolvimento de Sistemas, em São Luís (MA). Trabalho com **Java, Full Stack e automação de processos** e uso **Power BI** para análise de dados.
 
-Também sou cofundador da **[Lorestech](https://lorestech.com)**, onde desenvolvemos sites e sistemas sob medida para pequenos negócios.
+Também sou cofundador da **[Lorestech](https://lorestech.com.br)**, onde desenvolvemos sites e sistemas sob medida para pequenos negócios.
 
 ## O que eu faço
 
@@ -31,4 +31,4 @@ Também sou cofundador da **[Lorestech](https://lorestech.com)**, onde desenvolv
 ## Contato
 
 - LinkedIn: [wandeilson-lobato-dev](https://www.linkedin.com/in/wandeilson-lobato-dev)
-- Site da Lorestech: [lorestech.com](https://lorestech.com)
+- Site da Lorestech: [lorestech.com.br](https://lorestech.com.br)
